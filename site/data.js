@@ -80,7 +80,8 @@ window.PROFILE = {
     2026,
     83
    ]
-  ]
+  ],
+  "chapters": 0
  },
  "arc": [
   {
@@ -571,16 +572,16 @@ window.PROFILE = {
    "type": "Article"
   },
   {
-   "n": 1,
+   "n": 10,
    "year": 2023,
-   "authors": "D. M. Sanke, A. Sarkar, S. Das, N. G. Ghosh, H. S. Karmakar, S. S. Zade",
-   "title": "Iron-doped TiO2 nanorods coupled with naphthalenediimide (NDI) and EDOT-based donor–acceptor–donor small organic molecule for visible-light water oxidation",
-   "venue": "Materials Today Chemistry",
-   "ref": "33, 101699",
-   "doi": "10.1016/j.mtchem.2023.101699",
-   "cites": 14,
-   "theme": "pec",
-   "role": "first",
+   "authors": "N. G. Ghosh, A. Sarkar, D. M. Sanke, H. S. Karmakar, S. S. Zade",
+   "title": "Photocatalytic H2O2 production by thiophene-coupled benzotriazole and anthraquinone-based D–A-type polymer nanoparticles",
+   "venue": "Macromolecular Rapid Communications",
+   "ref": "2300013",
+   "doi": "10.1002/marc.202300013",
+   "cites": 4,
+   "theme": "h2o2",
+   "role": "co",
    "type": "Article"
   },
   {
@@ -597,19 +598,6 @@ window.PROFILE = {
    "type": "Article"
   },
   {
-   "n": 10,
-   "year": 2023,
-   "authors": "N. G. Ghosh, A. Sarkar, D. M. Sanke, H. S. Karmakar, S. S. Zade",
-   "title": "Photocatalytic H2O2 production by thiophene-coupled benzotriazole and anthraquinone-based D–A-type polymer nanoparticles",
-   "venue": "Macromolecular Rapid Communications",
-   "ref": "2300013",
-   "doi": "10.1002/marc.202300013",
-   "cites": 4,
-   "theme": "h2o2",
-   "role": "co",
-   "type": "Article"
-  },
-  {
    "n": 3,
    "year": 2023,
    "authors": "D. M. Sanke, A. V. Munde, J. Bezboruah, P. T. Bhattad, B. R. Sathe, S. S. Zade",
@@ -623,16 +611,29 @@ window.PROFILE = {
    "type": "Article"
   },
   {
-   "n": 6,
+   "n": 1,
+   "year": 2023,
+   "authors": "D. M. Sanke, A. Sarkar, S. Das, N. G. Ghosh, H. S. Karmakar, S. S. Zade",
+   "title": "Iron-doped TiO2 nanorods coupled with naphthalenediimide (NDI) and EDOT-based donor–acceptor–donor small organic molecule for visible-light water oxidation",
+   "venue": "Materials Today Chemistry",
+   "ref": "33, 101699",
+   "doi": "10.1016/j.mtchem.2023.101699",
+   "cites": 14,
+   "theme": "pec",
+   "role": "first",
+   "type": "Article"
+  },
+  {
+   "n": 9,
    "year": 2022,
-   "authors": "J. Bezboruah#, D. M. Sanke#, A. V. Munde, S. Das, H. S. Karmakar, S. S. Zade",
-   "title": "Nickel-doped TiO2 and thiophene–naphthalenediimide copolymer based inorganic/organic nano-heterostructure for the enhanced photoelectrochemical urea oxidation reaction",
-   "venue": "International Journal of Hydrogen Energy",
-   "ref": "48, 7361–7373",
-   "doi": "10.1016/j.ijhydene.2022.11.098",
-   "cites": 24,
-   "theme": "value",
-   "role": "cofirst",
+   "authors": "N. G. Ghosh, A. Sarkar, C. Kumar, H. S. Karmakar, D. M. Sanke, S. S. Zade",
+   "title": "Synthesis of diketopyrrolopyrrole and anthraquinone-based polymers of D–A1–D–A2 architecture by direct arylation polycondensation and designing inorganic/organic nano-heterostructured photoanodes for visible light water splitting",
+   "venue": "Sustainable Energy & Fuels",
+   "ref": "6, 2343–2357",
+   "doi": "10.1039/d1se01799c",
+   "cites": 14,
+   "theme": "pec",
+   "role": "co",
    "type": "Article"
   },
   {
@@ -649,16 +650,16 @@ window.PROFILE = {
    "type": "Article"
   },
   {
-   "n": 9,
+   "n": 6,
    "year": 2022,
-   "authors": "N. G. Ghosh, A. Sarkar, C. Kumar, H. S. Karmakar, D. M. Sanke, S. S. Zade",
-   "title": "Synthesis of diketopyrrolopyrrole and anthraquinone-based polymers of D–A1–D–A2 architecture by direct arylation polycondensation and designing inorganic/organic nano-heterostructured photoanodes for visible light water splitting",
-   "venue": "Sustainable Energy & Fuels",
-   "ref": "6, 2343–2357",
-   "doi": "10.1039/d1se01799c",
-   "cites": 14,
-   "theme": "pec",
-   "role": "co",
+   "authors": "J. Bezboruah#, D. M. Sanke#, A. V. Munde, S. Das, H. S. Karmakar, S. S. Zade",
+   "title": "Nickel-doped TiO2 and thiophene–naphthalenediimide copolymer based inorganic/organic nano-heterostructure for the enhanced photoelectrochemical urea oxidation reaction",
+   "venue": "International Journal of Hydrogen Energy",
+   "ref": "48, 7361–7373",
+   "doi": "10.1016/j.ijhydene.2022.11.098",
+   "cites": 24,
+   "theme": "value",
+   "role": "cofirst",
    "type": "Article"
   },
   {
