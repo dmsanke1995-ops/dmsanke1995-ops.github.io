@@ -1,0 +1,59 @@
+# Keeps the profile current without anyone touching it.
+# Every Monday (and on demand), it pulls new papers, book chapters and metrics from OpenAlex,
+# rebuilds the site data and the four CVs, saves the changes, and publishes the site to GitHub Pages.
+name: Update profile from OpenAlex
+
+on:
+  schedule:
+    - cron: "0 5 * * 1"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install CV tools
+        run: |
+          pip install python-docx
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libreoffice-writer fonts-dejavu > /dev/null
+
+      - name: Refresh from OpenAlex and rebuild
+        run: |
+          python3 build/refresh.py
+          python3 build/build.py
+
+      - name: Save changes
+        run: |
+          git config user.name "profile-bot"
+          git config user.email "profile-bot@users.noreply.github.com"
+          git add build/profile.json site/data.js site/cv
+          git diff --cached --quiet || git commit -m "Weekly update from OpenAlex"
+          git push || true
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - id: deploy
+        uses: actions/deploy-pages@v4
