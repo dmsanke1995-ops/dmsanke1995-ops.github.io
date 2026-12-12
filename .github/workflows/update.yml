@@ -36,7 +36,7 @@ jobs:
         run: |
           pip install python-docx
           sudo apt-get update -qq
-          sudo apt-get install -y -qq libreoffice-writer fonts-dejavu > /dev/null
+          sudo apt-get install -y -qq libreoffice-writer fonts-crosextra-carlito fonts-dejavu > /dev/null
 
       - name: Refresh from OpenAlex and rebuild
         run: |
