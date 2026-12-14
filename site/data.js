@@ -46,7 +46,7 @@ window.PROFILE = {
  ],
  "metrics": {
   "source": "OpenAlex",
-  "date": "12 Dec 2026",
+  "date": "14 Dec 2026",
   "papers": 21,
   "citations": 269,
   "hIndex": 11,
